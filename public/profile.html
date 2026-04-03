@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>User Profile</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="recommend.html">Recommendations</a>
+    <a href="index.html">Logout</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="card">
+
+    <h2>Your Profile</h2>
+
+    <input id="name" placeholder="Name">
+    <input id="age" type="number" placeholder="Age">
+    <input id="weight" placeholder="Weight">
+    <input id="height" placeholder="Height">
+
+    <button onclick="saveProfile()">Save Profile</button>
+
+    <p id="status"></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

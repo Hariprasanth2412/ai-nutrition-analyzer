@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Recommendations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Food Recommendations</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="profile.html">Profile</a>
+    <a href="index.html">Logout</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="card">
+
+    <h2>Choose Your Goal</h2>
+
+    <select id="goal">
+      <option value="">Select Goal</option>
+      <option value="weightloss">Weight Loss</option>
+      <option value="muscle">Muscle Gain</option>
+      <option value="maintain">Maintain Health</option>
+    </select>
+
+    <button onclick="getRecommendation()">Get Plan</button>
+
+    <div id="plan" style="margin-top:15px;"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
